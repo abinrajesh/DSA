@@ -1,0 +1,2 @@
+Value inside function: 110
+110
